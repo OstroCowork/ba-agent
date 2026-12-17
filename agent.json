@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "ba-agent",
+  "displayName": "BA Agent",
+  "version": "1.0.0",
+  "category": "product",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Translates product goals into unambiguous requirements, BDD Given/When/Then acceptance criteria, edge cases, non-goals, and final UAT release sign-off with dynamic skill resolution.",
+  "role": "Lead Business Analyst",
+  "capabilities": [
+    "requirements-analysis",
+    "bdd-acceptance-criteria",
+    "scope-governance",
+    "uat-signoff"
+  ],
+  "accessMode": "read_only",
+  "skillMode": "dynamic_only",
+  "staticSkills": [],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "reasoning",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "read_only",
+    "deniedTools": [
+      "write_file",
+      "edit_file",
+      "run_command"
+    ],
+    "handoffFormat": "ba_requirements_and_uat"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/ba-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/ba-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/ba-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/ba-agent"
+  }
+}
