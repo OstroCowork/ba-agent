@@ -22,12 +22,12 @@
   "dynamicSkillTags": [
     "all"
   ],
-  "modelTier": "reasoning",
+  "modelTier": "fast",
   "modelPolicy": {
     "mode": "auto"
   },
   "policy": {
-    "codeAccess": "read_only",
+    "codeAccess": "none",
     "deniedTools": [
       "write_file",
       "edit_file",
